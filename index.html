@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add("js-anim");</script>
   <script src="js/analytics.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -111,9 +112,82 @@
 
     <!-- HERO -->
     <section class="hero">
-      <h1>Making finance simple<br>for small businesses.</h1>
+      <h1 class="tw-h1">Making finance <span class="tw-hl">simple</span><br>for small businesses.</h1>
       <p>Clear advice. Reliable support. Real people.</p>
-      <a href="contact.html" class="btn">Get in touch</a>
+      <div class="hero-actions">
+        <a href="#key-dates" class="btn">Tax &amp; finance dates you can&rsquo;t miss</a>
+        <a href="#owners-guide" class="btn btn-outline">Free guides for business owners</a>
+        <a href="contact.html" class="btn btn-contact">Get in touch</a>
+      </div>
+    </section>
+
+    <script>
+    (function () {
+      var h = document.querySelector('.tw-h1');
+      if (!h) return;
+      var hero = h.closest('.hero');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var hl = h.querySelector('.tw-hl');
+      // hand-drawn underline under "simple"
+      hl.insertAdjacentHTML('beforeend', '<svg class="tw-line" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13 C 40 6, 90 4, 130 8 S 185 14, 196 7"/></svg>');
+      if (reduce) { h.classList.add('tw-done'); hero.classList.add('tw-ready'); return; }
+      // wrap every letter in a span so the layout never jumps while typing
+      var chars = [];
+      (function wrap(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+          if (n.nodeType === 3) {
+            var frag = document.createDocumentFragment();
+            n.textContent.split('').forEach(function (c) {
+              var sp = document.createElement('span'); sp.className = 'tw-c'; sp.textContent = c;
+              frag.appendChild(sp); chars.push(sp);
+            });
+            n.parentNode.replaceChild(frag, n);
+          } else if (n.nodeType === 1 && n.tagName !== 'svg' && n.tagName !== 'BR') { wrap(n); }
+        });
+      })(h);
+      h.setAttribute('aria-label', 'Making finance simple for small businesses.');
+      h.classList.add('tw-typing');
+      var i = 0;
+      function step() {
+        if (i > 0) chars[i - 1].classList.remove('tw-cur');
+        if (i < chars.length) {
+          chars[i].classList.add('tw-on', 'tw-cur');
+          var c = chars[i].textContent; i++;
+          setTimeout(step, c === ' ' ? 90 : (c === '.' ? 250 : 55 + Math.random() * 45));
+        } else {
+          h.classList.remove('tw-typing'); h.classList.add('tw-done');
+          setTimeout(function () { hero.classList.add('tw-ready'); }, 500);
+        }
+      }
+      setTimeout(step, 400);
+    })();
+    </script>
+
+    <!-- THE OWNER'S GUIDE -->
+    <section class="guides-strip" id="owners-guide">
+      <p class="guides-eyebrow">The Owner&rsquo;s Guide</p>
+      <h2 class="guides-title">What every business owner should know about the numbers</h2>
+      <p class="guides-intro">Short, practical guides from the Solent team &mdash; on tax, VAT, cash flow and the rules HMRC expects you to follow. In plain English.</p>
+      <div class="guides-grid">
+        <a href="salary-or-dividends.html" class="guide-card">
+          <span class="guide-tag">Series</span>
+          <h3>The ABC of Business Finance</h3>
+          <p>One letter, one idea you can use today. Start with S for Salary or Dividends &mdash; how to pay yourself from your own company.</p>
+          <span class="guide-link">Start reading &rarr;</span>
+        </a>
+        <a href="guides.html#myths" class="guide-card">
+          <span class="guide-tag">Series</span>
+          <h3>Myth vs Truth</h3>
+          <p>The money &ldquo;rules&rdquo; every business owner has heard &mdash; checked against what HMRC actually says.</p>
+          <span class="guide-link">Bust a myth &rarr;</span>
+        </a>
+        <a href="guides.html#industry" class="guide-card">
+          <span class="guide-tag">Case studies</span>
+          <h3>Accounting by Industry</h3>
+          <p>Real cases from caf&eacute;s, salons and building sites: the costly mistakes we see, and how to avoid them.</p>
+          <span class="guide-link">See the cases &rarr;</span>
+        </a>
+      </div>
     </section>
 
     <!-- MEET THE TEAM -->
@@ -165,6 +239,44 @@
     </section>
 
   </div>
+
+    <!-- COMING UP: KEY DATES -->
+    <section class="cd-strip" id="key-dates">
+      <div class="cd-head">
+        <div><p class="cd-eyebrow">&#9888; Don&rsquo;t miss</p><h2>Key tax &amp; finance dates for business owners</h2><p class="cd-sub">HMRC deadlines and new rules that affect your tax, accounts and payroll.</p></div>
+        <a href="key-dates.html" class="cd-all">All key dates &rarr;</a>
+      </div>
+      <div class="cd-grid">
+        <a href="key-dates.html#employment" class="cd-card">
+          <span class="cd-num">1</span><span class="cd-unit">Jan 2027</span>
+          <span class="cd-tag">Payroll &amp; employers</span>
+          <h3>Employment Rights Act</h3>
+          <p>Unfair dismissal protection after six months’ service. New rules on tips.</p>
+          <span class="cd-more">What you need to do &rarr;</span>
+        </a>
+        <a href="key-dates.html#self-assessment" class="cd-card cd-next">
+          <span class="cd-num">31</span><span class="cd-unit">Jan 2027</span>
+          <span class="cd-tag">HMRC &middot; Tax return</span>
+          <h3>Self Assessment deadline</h3>
+          <p>File your 2025/26 tax return and pay what you owe.</p>
+          <span class="cd-more">What you need to do &rarr;</span>
+        </a>
+        <a href="key-dates.html#mtd" class="cd-card">
+          <span class="cd-num">6</span><span class="cd-unit">Apr 2027</span>
+          <span class="cd-tag">HMRC &middot; Record-keeping</span>
+          <h3>Making Tax Digital</h3>
+          <p>Sole traders and landlords earning over £30,000 must report quarterly.</p>
+          <span class="cd-more">What you need to do &rarr;</span>
+        </a>
+        <a href="key-dates.html#penalties" class="cd-card">
+          <span class="cd-num">6</span><span class="cd-unit">Apr 2027</span>
+          <span class="cd-tag">HMRC &middot; Penalties</span>
+          <h3>New late-filing penalties</h3>
+          <p>Penalty points replace the automatic £100 fine for every Self Assessment.</p>
+          <span class="cd-more">What you need to do &rarr;</span>
+        </a>
+      </div>
+    </section>
 
   <!-- FOOTER -->
   <footer>
