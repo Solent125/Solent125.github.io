@@ -38,3 +38,33 @@
 .chr-foot a { color: #5a5346; text-decoration: underline; }
 @media (max-width: 860px) { .chr-cols { column-count: 2; } .chr-boxes { grid-template-columns: 1fr; } .chr-head { font-size: 2.4rem; } .chr-title { font-size: 2.6rem; } }
 @media (max-width: 560px) { .chr-paper { padding: 1.6rem 1.2rem; } .chr-cols { column-count: 1; } .chr-title { font-size: 1.75rem; } .chr-head { font-size: 1.9rem; } .chr-ears span:last-child, .chr-ears span:first-child { font-size: .6rem; } .chr-dateline { font-size: .62rem; letter-spacing: .06em; } }
+
+/* Chronicle front page */
+.chx-h1 { font-family: "Old Standard TT", serif; font-weight: 400; font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; margin: -.2rem 0 .6rem; }
+.chx-editor { max-width: 760px; margin: 1.2rem auto 1.6rem; text-align: center; }
+.chx-ed-text { font-family: "Old Standard TT", serif; font-style: italic; font-size: 1.75rem; line-height: 1.45; }
+.chx-ed-note { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; margin-top: 1rem; }
+.chx .chr-mast { border-bottom: 4px double #1E1C18; }
+@media (max-width: 560px) { .chx-ed-text { font-size: 1.3rem; } }
+
+
+.chx .chr-deck { max-width: 640px; }
+.chx-lead { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.6rem; align-items: center; border-top: 3px double #1E1C18; border-bottom: 3px double #1E1C18; padding: 1.2rem 0; margin: .4rem 0 1.4rem; }
+.chx-lead img, .chx-item img { width: 100%; height: auto; display: block; mix-blend-mode: multiply; filter: sepia(.25) contrast(1.05); }
+.chx-lead h2 { font-family: "Playfair Display", "Old Standard TT", serif; font-weight: 900; text-transform: uppercase; font-size: 2rem; line-height: 1.08; margin: .3rem 0 .6rem; }
+.chx-no { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; }
+.chx-deck { font-style: italic; font-size: 1rem; line-height: 1.5; }
+.chx-go { display: inline-block; margin-top: .6rem; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; border-bottom: 1px solid #1E1C18; }
+.chx-section { text-align: center; font-size: .82rem; letter-spacing: .3em; text-transform: uppercase; margin: .2rem 0 1rem; }
+.chx-section::before, .chx-section::after { content: " — "; }
+.chx-grid { display: grid; grid-template-columns: repeat(3,1fr); }
+.chx-item { display: block; padding: 0 1.1rem 1.4rem; border-right: 1px solid #b9ae95; margin-bottom: 1.4rem; border-bottom: 1px solid #b9ae95; }
+.chx-item:nth-child(3n) { border-right: 0; } .chx-item:nth-child(3n+1) { padding-left: 0; } .chx-item:nth-child(3n) { padding-right: 0; }
+.chx-item h2 { font-family: "Playfair Display", "Old Standard TT", serif; font-weight: 800; font-size: 1.2rem; line-height: 1.2; margin: .6rem 0 .4rem; }
+.chx-item .chx-no { margin-top: .7rem; }
+.chx-item .chx-deck { font-size: .92rem; }
+.chx-lead, .chx-item { transition: background .2s; } .chx-lead:hover, .chx-item:hover { background: rgba(191,216,213,.35); }
+.chx-foot { border-top: 4px double #1E1C18; padding-top: 1rem; text-align: center; font-size: 1rem; }
+.chx-foot a { display: inline-block; margin-top: .4rem; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; border-bottom: 1px solid #1E1C18; }
+@media (max-width: 860px) { .chx-lead { grid-template-columns: 1fr; } .chx-grid { grid-template-columns: 1fr 1fr; } .chx-item, .chx-item:nth-child(n) { border-right: 0; padding: 0 0 1.2rem; } }
+@media (max-width: 560px) { .chx-grid { grid-template-columns: 1fr; } .chx-lead h2 { font-size: 1.6rem; } }
