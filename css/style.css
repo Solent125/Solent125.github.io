@@ -799,3 +799,8 @@ footer a:hover { color: var(--mint); }
 .hero > p, .hero .hero-actions { transition: opacity .7s ease, transform .7s ease; }
 .js-anim .hero:not(.tw-ready) > p, .js-anim .hero:not(.tw-ready) .hero-actions { opacity: 0; transform: translateY(10px); }
 @media (prefers-reduced-motion: reduce) { .tw-done .tw-line path { transition: none; } }
+/* key-dates cards: mint highlight follows the cursor */
+.cd-card:hover, .cd-card:focus-visible { background: var(--mint); color: var(--navy); border-top-color: #F2A65A; transform: translateY(-3px); }
+.cd-card:hover .cd-unit, .cd-card:focus-visible .cd-unit, .cd-card:hover .cd-more, .cd-card:focus-visible .cd-more { color: var(--teal); }
+.cd-card:hover .cd-tag, .cd-card:focus-visible .cd-tag { background: var(--navy); color: var(--white); }
+.cd-card { transition: transform .15s, background .2s, color .2s; }

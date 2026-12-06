@@ -33,6 +33,10 @@
 .gd-note { font-size: .82rem !important; color: var(--grey-text); }
 .gd-note a, .gd-back a { color: var(--teal); text-decoration: underline; }
 .gd-back { margin-top: 1rem; font-weight: 600; }
+.gd-article h3 { font-family: var(--font-display); font-size: 1.2rem; margin: 1.4rem 0 .4rem; }
+.gd-letternav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--grey-light); }
+.gd-letternav a { font-weight: 600; color: var(--teal); }
+.gd-letternav a:last-child { margin-left: auto; text-align: right; }
 /* hub */
 .gd-hub { max-width: var(--max-w); margin: 0 auto; padding: 2.4rem 2rem 4rem; color: var(--navy); }
 .gd-hub-lead { font-size: 1.12rem; line-height: 1.7; max-width: 760px; margin-bottom: 1rem; }
