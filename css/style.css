@@ -804,3 +804,7 @@ footer a:hover { color: var(--mint); }
 .cd-card:hover .cd-unit, .cd-card:focus-visible .cd-unit, .cd-card:hover .cd-more, .cd-card:focus-visible .cd-more { color: var(--teal); }
 .cd-card:hover .cd-tag, .cd-card:focus-visible .cd-tag { background: var(--navy); color: var(--white); }
 .cd-card { transition: transform .15s, background .2s, color .2s; }
+/* owner's guide cards: mint on hover, like key-dates cards */
+.guide-card { transition: transform .15s, box-shadow .2s, background .2s, border-color .2s; }
+.guide-card:hover, .guide-card:focus-visible { background: var(--mint); border-top-color: #F2A65A; }
+.guide-card:hover p, .guide-card:focus-visible p { color: var(--navy); }
