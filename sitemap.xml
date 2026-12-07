@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://solentconsultancy.com/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://solentconsultancy.com/about.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://solentconsultancy.com/services.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://solentconsultancy.com/pricing.html</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://solentconsultancy.com/services.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://solentconsultancy.com/pricing.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://solentconsultancy.com/reviews.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://solentconsultancy.com/contact.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://solentconsultancy.com/privacy.html</loc><lastmod>2026-11-19</lastmod></url>
@@ -138,5 +138,21 @@
   <url>
     <loc>https://solentconsultancy.com/case-studies.html</loc>
     <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://solentconsultancy.com/accountant-for-sole-traders.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://solentconsultancy.com/limited-company-accountant.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://solentconsultancy.com/accountant-for-cis-subcontractors.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://solentconsultancy.com/accountant-for-landlords.html</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>
