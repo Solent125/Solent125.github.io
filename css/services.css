@@ -61,8 +61,22 @@
 .sv-table:not(.sv-bands) td:nth-child(3) { font-weight: 400; text-align: left; white-space: normal; color: var(--grey-text); font-size: .9rem; }
 .sv-table:not(.sv-bands) td:nth-child(2) { font-weight: 600; white-space: nowrap; }
 .sv-bands td { font-weight: 600; } .sv-bands td:first-child { font-weight: 400; }
+.sv-startup { display: flex; gap: 2rem; align-items: center; justify-content: space-between; background: var(--navy); color: var(--white); border-radius: 6px; border-bottom: 6px solid var(--mint); padding: 1.8rem 2rem; margin-top: 1.4rem; scroll-margin-top: calc(var(--nav-h) + 12px); }
+.sv-startup h3 { font-family: var(--font-display); font-size: 1.5rem; margin: .2rem 0 .5rem; } .sv-startup p { color: var(--mint); } .sv-startup b { color: var(--white); } .sv-startup .sv-eyebrow { color: #F2A65A; }
+.sv-startup .btn { background: var(--teal); border: 2px solid var(--teal); color: var(--white); white-space: nowrap; }
+.sv-mh { margin-top: 1.6rem; }
 .sv-table { width: 100%; border-collapse: collapse; background: var(--white); }
 .sv-table th { text-align: left; background: var(--navy); color: var(--white); padding: .7rem .9rem; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
 .sv-table td { padding: .7rem .9rem; border-bottom: 1px solid var(--grey-light); } .sv-table td:last-child { font-weight: 600; text-align: right; white-space: nowrap; }
+@media (max-width: 640px) {
+  .sv-table:not(.sv-bands), .sv-table:not(.sv-bands) tbody, .sv-table:not(.sv-bands) tr, .sv-table:not(.sv-bands) td { display: block; width: 100%; }
+  .sv-table:not(.sv-bands) tr:first-child:has(th) { display: none; }
+  .sv-table:not(.sv-bands) tr { padding: .8rem .9rem; border-bottom: 1px solid var(--grey-light); }
+  .sv-table:not(.sv-bands) td { padding: .1rem 0; border: 0; text-align: left !important; }
+  .sv-table:not(.sv-bands) td:first-child { font-weight: 600; }
+  .sv-bands th, .sv-bands td { padding: .55rem .5rem; font-size: .85rem; } .sv-bands th { font-size: .66rem; letter-spacing: .04em; }
+  .sv-startup { flex-direction: column; align-items: flex-start; padding: 1.4rem; }
+  .sv-wrap { padding: 2.4rem 1.2rem; }
+}
 @media (max-width: 900px) { .sv-pkgs, .sv-rel, .sv-needs { grid-template-columns: 1fr; } .sv-whos { grid-template-columns: 1fr 1fr; } .sv-two { grid-template-columns: 1fr; } .sv-hero h1 { font-size: 2rem; } }
 @media (max-width: 560px) { .sv-whos { grid-template-columns: 1fr; } }

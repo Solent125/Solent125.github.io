@@ -72,4 +72,11 @@
 .mv-pill { display: inline-block; background: var(--mint); color: var(--navy); font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: .45rem 1rem; border-radius: 999px; }
 .mv-verdict { background: var(--mint-light); padding: 1rem 1.2rem; border-left: 5px solid var(--teal); }
 html { scroll-behavior: smooth; }
+@media (max-width: 600px) {
+  .gd-table, .gd-table tbody, .gd-table tr, .gd-table td { display: block; width: 100%; }
+  .gd-table tr:first-child:has(th) { display: none; }
+  .gd-table tr { padding: .7rem .2rem; border-bottom: 1px solid var(--grey-light); }
+  .gd-table td { padding: .1rem 0; border: 0; text-align: left !important; white-space: normal !important; }
+  .gd-table td:first-child { font-weight: 600; }
+}
 @media (max-width: 600px) { .gd-article h1 { font-size: 1.8rem; } .gd-myth { padding: 1.3rem; border-width: 7px; } }
