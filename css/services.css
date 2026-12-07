@@ -43,6 +43,8 @@
 .sv-go { font-weight: 600; font-size: .9rem; color: var(--teal); margin-top: .9rem; }
 .sv-needs { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; margin-top: 1.2rem; }
 .sv-need { background: var(--white); border-radius: 6px; padding: 1.4rem 1.3rem; border-left: 4px solid var(--mint-dark); scroll-margin-top: calc(var(--nav-h) + 12px); }
+.sv-need { display: flex; flex-direction: column; }
+.sv-need p { flex: 1; }
 .sv-need h3 { font-family: var(--font-display); font-size: 1.2rem; margin-bottom: .4rem; } .sv-need p { font-size: .95rem; color: var(--grey-text); }
 .sv-lead-by { display: block; margin-top: .7rem; font-size: .78rem; font-weight: 600; color: var(--teal); }
 .sv-tabs { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; margin-top: 1.6rem; }
