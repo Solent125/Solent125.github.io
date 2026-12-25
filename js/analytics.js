@@ -87,24 +87,24 @@
       };
     }
 
-    // Count contact form submissions as a lead in GA.
+    // Count form submissions (contact form and fee-request forms) as a lead in GA.
     // Wait (max 1 second) for the event to be sent before leaving the page.
-    var form = document.querySelector('form[action*="formspree"]');
-    if (form) {
+    Array.prototype.forEach.call(document.querySelectorAll('form[action*="formspree"]'), function (form) {
       form.addEventListener('submit', function (e) {
         if (form.dataset.sent) return;
         e.preventDefault();
         var done = false;
         function go() { if (done) return; done = true; form.dataset.sent = '1'; form.submit(); }
         gtag('event', 'generate_lead', {
-          form_name: 'contact',
+          form_name: form.getAttribute('data-form') || 'contact',
+          page: location.pathname,
           transport_type: 'beacon',
           event_callback: go,
           event_timeout: 1000
         });
         setTimeout(go, 1200);
       });
-    }
+    });
 
     // Count clicks on Solent's phone, WhatsApp, email and social links
     // (clicks on clients' own contacts in testimonials are not counted)
