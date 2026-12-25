@@ -111,3 +111,28 @@
 .sv-qnote a { color: var(--teal); }
 @media (max-width: 900px) { .sv-quote-in { grid-template-columns: 1fr; gap: 1.8rem; } }
 @media (max-width: 560px) { .sv-qrow { grid-template-columns: 1fr; } .sv-quote h2 { font-size: 1.6rem; } }
+
+.sv-why-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+@media (max-width: 900px) { .sv-why-row { grid-template-columns: 1fr; } }
+.sv-faq a { color: var(--teal); font-weight: 600; }
+.hp-sa { background: var(--navy); color: var(--white); border-bottom: 5px solid var(--mint); }
+.hp-sa-in { max-width: 1100px; margin: 0 auto; padding: 1.4rem 2rem; display: flex; align-items: center; gap: 1.6rem; flex-wrap: wrap; }
+.hp-sa-days { font-family: var(--font-display); font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--mint); text-align: center; min-width: 4.5rem; }
+.hp-sa-days small { display: block; font-family: var(--font-body); font-size: .7rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-top: .3rem; }
+.hp-sa-txt { flex: 1; min-width: 240px; }
+.hp-sa-txt h2 { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.25; color: var(--white); margin: 0 0 .35rem; }
+.hp-sa-txt p { color: var(--mint); margin: 0; }
+.hp-sa-cta { display: flex; gap: .7rem; flex-wrap: wrap; }
+.hp-sa-cta .btn { background: var(--teal); border: 2px solid var(--teal); color: var(--white); }
+.hp-sa-cta .btn-outline { background: transparent; border: 2px solid var(--mint); color: var(--white); }
+@media (max-width: 600px) { .hp-sa-in { padding: 1.2rem 1.2rem; gap: 1rem; } .hp-sa-txt h2 { font-size: 1.2rem; } .hp-sa-cta { width: 100%; } .hp-sa-cta a { flex: 1; text-align: center; } }
+
+.sv-qrev { margin-top: 2.6rem; padding-top: 2rem; border-top: 1px solid rgba(191,216,213,.25); }
+.sv-qrev-h { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--mint); margin: 0 0 1rem; }
+.sv-qrev-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.sv-rv { margin: 0; background: rgba(255,255,255,.06); border-left: 4px solid var(--mint); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.sv-rv blockquote { margin: 0 0 .8rem; color: var(--white); font-family: var(--font-display); font-size: 1.05rem; line-height: 1.55; }
+.sv-rv figcaption { color: var(--mint); font-size: .85rem; }
+.sv-rv figcaption b { color: var(--white); }
+.sv-qrev-all { margin: 1rem 0 0; } .sv-qrev-all a { color: var(--mint); font-weight: 600; }
+@media (max-width: 900px) { .sv-qrev-grid { grid-template-columns: 1fr; } }
