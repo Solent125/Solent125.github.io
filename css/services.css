@@ -82,3 +82,32 @@
 }
 @media (max-width: 900px) { .sv-pkgs, .sv-rel, .sv-needs { grid-template-columns: 1fr; } .sv-whos { grid-template-columns: 1fr 1fr; } .sv-two { grid-template-columns: 1fr; } .sv-hero h1 { font-size: 2rem; } }
 @media (max-width: 560px) { .sv-whos { grid-template-columns: 1fr; } }
+
+.sv-sa { min-width: 0; }
+.sv-sa .sv-table td, .sv-sa .sv-table td:last-child { white-space: normal; text-align: left; font-weight: 400; }
+.sv-sa .sv-table td:first-child { font-weight: 600; white-space: nowrap; }
+@media (max-width: 600px) { .sv-sa .sv-table td:first-child { white-space: normal; } }
+.sv-need-more { display: block; margin-top: .6rem; font-size: .88rem; font-weight: 600; color: var(--teal); }
+.sv-quote { background: var(--navy); color: var(--white); padding: 3.4rem 0; border-bottom: 6px solid var(--mint); }
+.sv-quote-in { display: grid; grid-template-columns: 1fr 1.25fr; gap: 3rem; align-items: start; }
+.sv-quote h2 { font-family: var(--font-display); font-size: 2rem; margin-bottom: .6rem; color: var(--white); }
+.sv-quote-txt p { color: var(--mint); line-height: 1.7; }
+.sv-quote-small { margin-top: 1.4rem; font-size: .9rem; }
+.sv-quote-alt { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: .7rem; }
+.sv-quote-alt a { display: inline-block; padding: .7rem 1.3rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.sv-wa { background: #25D366; color: #0b3d22; }
+.sv-wa:hover { background: #1fb457; }
+.sv-tel { border: 2px solid var(--mint); color: var(--white); }
+.sv-tel:hover { background: var(--mint); color: var(--navy); }
+.sv-qform { background: var(--white); color: var(--navy); border-radius: 10px; padding: 1.6rem; display: grid; gap: .9rem; }
+.sv-qrow { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+.sv-qform label { display: grid; gap: .35rem; font-size: .85rem; font-weight: 600; }
+.sv-qform label em { font-style: normal; font-weight: 400; color: var(--grey-text); }
+.sv-table td a { color: var(--teal); font-weight: 600; }
+.sv-qform input, .sv-qform select, .sv-qform textarea { width: 100%; box-sizing: border-box; background: var(--off-white); border: 1px solid var(--mint-dark); border-radius: 5px; padding: .7rem .85rem; font-family: var(--font-body); font-size: .95rem; color: var(--navy); }
+.sv-qform input:focus, .sv-qform select:focus, .sv-qform textarea:focus { outline: none; border-color: var(--teal); }
+.sv-qform .btn { justify-self: start; background: var(--teal); border: 2px solid var(--teal); color: var(--white); cursor: pointer; }
+.sv-qnote { font-size: .78rem; color: var(--grey-text); margin: 0; }
+.sv-qnote a { color: var(--teal); }
+@media (max-width: 900px) { .sv-quote-in { grid-template-columns: 1fr; gap: 1.8rem; } }
+@media (max-width: 560px) { .sv-qrow { grid-template-columns: 1fr; } .sv-quote h2 { font-size: 1.6rem; } }
