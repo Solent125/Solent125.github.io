@@ -9,6 +9,7 @@
   <link rel="canonical" href="https://solentconsultancy.com/" />
   <meta name="description" content="Qualified accountancy, bookkeeping, and business strategy — all under one roof. Clear advice, reliable support, real people." />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/services.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,6 +123,36 @@
         <a href="contact.html" class="btn btn-contact">Get in touch</a>
       </div>
     </section>
+
+    <!-- SELF ASSESSMENT SEASON BANNER -->
+    <section class="hp-sa" id="hp-sa" aria-label="Self Assessment deadline">
+      <div class="hp-sa-in">
+        <div class="hp-sa-days" id="hp-sa-days" hidden></div>
+        <div class="hp-sa-txt">
+          <h2 id="hp-sa-h">Self Assessment deadline: 31 January 2027</h2>
+          <p id="hp-sa-p">We prepare and file your tax return for you, from £215 — no last-minute stress.</p>
+        </div>
+        <div class="hp-sa-cta"><a class="btn" id="hp-sa-a1" href="self-assessment-tax-return.html#quote">Get my fee</a><a class="btn btn-outline" id="hp-sa-a2" href="self-assessment-tax-return.html">What’s included</a></div>
+      </div>
+    </section>
+    <script>
+    (function () {
+      var deadline = new Date('2027-01-31T23:59:59Z'), end = new Date('2027-07-31T23:59:59Z'), now = new Date();
+      var box = document.getElementById('hp-sa');
+      if (!box) return;
+      if (now > end) { box.style.display = 'none'; return; }
+      if (now > deadline) {
+        document.getElementById('hp-sa-h').textContent = 'Missed the 31 January Self Assessment deadline?';
+        document.getElementById('hp-sa-p').textContent = 'We can still file your 2025/26 return quickly — and help keep penalties and interest down.';
+        var a1 = document.getElementById('hp-sa-a1'); a1.textContent = 'Get help now'; a1.href = 'late-self-assessment-tax-return.html#quote';
+        var a2 = document.getElementById('hp-sa-a2'); a2.textContent = 'What happens next'; a2.href = 'late-self-assessment-tax-return.html';
+        return;
+      }
+      var days = Math.ceil((deadline - now) / 86400000), d = document.getElementById('hp-sa-days');
+      d.innerHTML = days + '<small>' + (days === 1 ? 'day left' : 'days left') + '</small>';
+      d.hidden = false;
+    })();
+    </script>
 
     <script>
     (function () {
@@ -307,6 +338,27 @@
         <img src="images/portman-logo.png" alt="Portman — Personal Professional Business Finance">
       </div>
     </section>
+
+    <!-- FEE REQUEST -->
+<section class="sv-quote" id="quote"><div class="sv-wrap sv-quote-in">
+      <div class="sv-quote-txt">
+        <h2>Get your fee</h2>
+        <p>Tell us a little about your business and we’ll confirm your fee before we start. No obligation.</p>
+        <p class="sv-quote-small">We reply within 24 hours. Prefer to talk?</p>
+        <div class="sv-quote-alt"><a class="sv-wa" href="https://wa.me/447359721436" target="_blank" rel="noopener">WhatsApp us</a><a class="sv-tel" href="tel:02080502775">020 8050 2775</a></div>
+      </div>
+      <form class="sv-qform" action="https://formspree.io/f/xgodnwly" method="POST" data-form="quote">
+        <input type="hidden" name="_subject" value="Fee request — Home page" />
+        <input type="hidden" name="page" value="Home page" />
+        <div class="sv-qrow"><label>Your name<input type="text" name="name" required /></label><label>Email<input type="email" name="email" required /></label></div>
+        <div class="sv-qrow"><label>I am a…<select name="business" required><option value="">Choose…</option><option>Sole trader or freelancer</option><option>Limited company or contractor</option><option>CIS subcontractor</option><option>Landlord</option><option>Self Assessment tax return only</option><option>Starting a business</option><option>Something else</option></select></label><label>Annual turnover<select name="turnover"><option value="">Choose…</option><option>Up to £30,000</option><option>£30,001 – £50,000</option><option>£50,001 – £85,000</option><option>£85,001 – £150,000</option><option>£150,001 – £250,000</option><option>Over £250,000</option><option>Not sure</option></select></label></div>
+        <label><span class="sv-ql">Phone <em>(optional)</em></span><input type="tel" name="phone" /></label>
+        <label><span class="sv-ql">Anything we should know? <em>(optional)</em></span><textarea name="message" rows="3"></textarea></label>
+        <button type="submit" class="btn">Get my fee</button>
+        <p class="sv-qnote">We use your details only to reply to you. <a href="privacy.html">Privacy</a></p>
+      </form>
+    </div><div class="sv-wrap sv-qrev"><p class="sv-qrev-h">What our clients say</p><div class="sv-qrev-grid"><figure class="sv-rv"><blockquote>“Elina and Lara made the transition really easy, since using them it feels like a weight has been lifted… I feel like our business is in excellent hands.”</blockquote><figcaption><b>Garry and Corri</b> &middot; Owners of a construction business</figcaption></figure><figure class="sv-rv"><blockquote>“I know I can always get hold of her if something comes up. Having a friendly and competent person who explains things in a way that makes sense has been a real relief.”</blockquote><figcaption><b>Rick</b> &middot; Property owner</figcaption></figure></div><p class="sv-qrev-all"><a href="reviews.html">Read all reviews &rarr;</a></p></div></section>
+
 
   <!-- FOOTER -->
   <footer>
