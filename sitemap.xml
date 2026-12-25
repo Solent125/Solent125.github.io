@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://solentconsultancy.com/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://solentconsultancy.com/about.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://solentconsultancy.com/services.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://solentconsultancy.com/pricing.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://solentconsultancy.com/services.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://solentconsultancy.com/pricing.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://solentconsultancy.com/reviews.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://solentconsultancy.com/contact.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://solentconsultancy.com/privacy.html</loc><lastmod>2026-11-19</lastmod></url>
   <url>
     <loc>https://solentconsultancy.com/key-dates.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://solentconsultancy.com/guides.html</loc>
@@ -158,5 +158,9 @@
   <url>
     <loc>https://solentconsultancy.com/case-at-the-online-shop-selling-on-etsy-ebay-vinted-tax.html</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://solentconsultancy.com/self-assessment-tax-return.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
