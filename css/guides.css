@@ -90,3 +90,7 @@ html { scroll-behavior: smooth; }
 .gd-pg-mid { background: var(--navy); color: var(--white); border-color: var(--navy); text-align: center; white-space: nowrap; }
 .gd-pg:not(.gd-pg-empty):hover { background: var(--mint); border-color: var(--mint); color: var(--navy); }
 @media (max-width: 640px) { .gd-pager { grid-template-columns: 1fr 1fr; } .gd-pg-mid { grid-column: 1 / -1; order: -1; } .gd-pg-empty { display: none; } }
+
+/* Inline links inside guide text */
+.gd-article > p a, .gd-article li a { color: var(--teal); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.gd-article > p a:hover, .gd-article li a:hover { color: var(--navy); }
