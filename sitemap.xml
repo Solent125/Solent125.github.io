@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://solentconsultancy.com/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://solentconsultancy.com/about.html</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://solentconsultancy.com/services.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://solentconsultancy.com/pricing.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://solentconsultancy.com/services.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://solentconsultancy.com/pricing.html</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://solentconsultancy.com/reviews.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://solentconsultancy.com/contact.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://solentconsultancy.com/privacy.html</loc><lastmod>2026-11-19</lastmod></url>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://solentconsultancy.com/salary-or-dividends.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://solentconsultancy.com/myth-accountant-responsible-for-mistakes.html</loc>
@@ -125,7 +125,7 @@
   </url>
   <url>
     <loc>https://solentconsultancy.com/xero-bookkeeping.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://solentconsultancy.com/year-end-tax-planning.html</loc>
@@ -166,5 +166,9 @@
   <url>
     <loc>https://solentconsultancy.com/late-self-assessment-tax-return.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://solentconsultancy.com/bookkeeping-services.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
